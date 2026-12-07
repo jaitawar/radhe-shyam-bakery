@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact &amp; Pre-Orders | Radhe Shyam Bakery, Irla, Mumbai</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container navbar-wrapper">
+            <a href="./index.html" class="brand-name">Radhe Shyam Bakery</a>
+            <button type="button" id="menu-toggle-btn" class="menu-toggle-btn">Menu</button>
+            <nav id="main-nav" class="main-nav">
+                <ul class="nav-list">
+                    <li><a href="./index.html" class="nav-link-item">Home</a></li>
+                    <li><a href="./about.html" class="nav-link-item">About</a></li>
+                    <li><a href="./menu.html" class="nav-link-item">Menu</a></li>
+                    <li><a href="./contact.html" class="nav-link-item active-link">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-banner">
+            <div class="container">
+                <h1 class="page-title">Contact &amp; Order Inquiry</h1>
+                <p class="page-subtitle">Call us, chat on WhatsApp, or send your custom cake and pre-order details below.</p>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <div class="container">
+                <div class="row g-4">
+                    <!-- Direct Contact Info & Hours -->
+                    <div class="col-12 col-lg-5">
+                        <div class="contact-info-box">
+                            <h2 class="section-title">Reach Us Directly</h2>
+                            <p class="contact-line"><strong>Shop Address:</strong> Shop No. 23, Irla, Navpada, Vile Parle West, Mumbai</p>
+                            <p class="contact-line"><strong>Phone:</strong> <a href="tel:+918432545070">8432545070</a></p>
+                            <p class="contact-line"><strong>Email:</strong> <a href="mailto:shreevardhandashmukhe47@gmail.com">shreevardhandashmukhe47@gmail.com</a></p>
+
+                            <div class="cta-group contact-buttons">
+                                <a href="https://wa.me/918432545070" target="_blank" class="btn-primary-cta">WhatsApp Now</a>
+                                <a href="tel:+918432545070" class="btn-secondary-cta">Call Shop</a>
+                            </div>
+
+                            <p class="map-link-box">
+                                <strong>Location Map:</strong>
+                                <a href="https://www.google.com/maps/search/?api=1&query=Radhe+Shyam+Bakery+Shop+No+23+Irla+Navpada+Vile+Parle+West+Mumbai" target="_blank" class="inline-link">Open Radhe Shyam Bakery on Google Maps</a>
+                            </p>
+
+                            <h3 class="hours-heading">Opening Hours</h3>
+                            <table class="bakery-table">
+                                <thead>
+                                    <tr>
+                                        <th>Day</th>
+                                        <th>Hours</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>Monday to Sunday (Daily)</td>
+                                        <td>9:00 AM - 10:00 PM</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+
+                    <!-- Working Contact & Order Form (Strictly Syllabus Inputs) -->
+                    <div class="col-12 col-lg-7">
+                        <div class="form-card">
+                            <h2 class="section-title">Send an Order or Inquiry</h2>
+                            <p class="section-intro">Fill in your details below. Clicking Send Inquiry opens your email app addressed to Radhe Shyam Bakery.</p>
+
+                            <form id="contact-form" action="mailto:shreevardhandashmukhe47@gmail.com" method="post" enctype="text/plain">
+                                <div class="form-group">
+                                    <label for="customer-name" class="form-label-custom">Full Name</label>
+                                    <input type="text" id="customer-name" name="CustomerName" class="form-input" required minlength="2" maxlength="60">
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="customer-email" class="form-label-custom">Email Address</label>
+                                    <input type="email" id="customer-email" name="CustomerEmail" class="form-input" required>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="customer-phone" class="form-label-custom">10-Digit Phone / WhatsApp Number</label>
+                                    <input type="text" id="customer-phone" name="PhoneNumber" class="form-input" required minlength="10" maxlength="10">
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="item-quantity" class="form-label-custom">Quantity / Number of People</label>
+                                    <input type="number" id="item-quantity" name="Quantity" class="form-input" value="1" required>
+                                </div>
+
+                                <div class="form-group">
+                                    <p class="form-label-custom">What are you inquiring about?</p>
+                                    <div class="choice-group">
+                                        <label class="choice-label">
+                                            <input type="radio" name="OrderType" value="Custom Cake" required> Custom Cake
+                                        </label>
+                                        <label class="choice-label">
+                                            <input type="radio" name="OrderType" value="Pre-Order / Bulk"> Pre-Order / Bulk
+                                        </label>
+                                        <label class="choice-label">
+                                            <input type="radio" name="OrderType" value="General Inquiry"> General Inquiry
+                                        </label>
+                                    </div>
+                                </div>
+
+                                <div class="form-group">
+                                    <p class="form-label-custom">Optional Preferences</p>
+                                    <div class="choice-group">
+                                        <label class="choice-label">
+                                            <input type="checkbox" name="PreferenceEggless" value="Eggless"> Eggless
+                                        </label>
+                                        <label class="choice-label">
+                                            <input type="checkbox" name="PreferenceGiftWrap" value="Gift Pack"> Gift Packing
+                                        </label>
+                                    </div>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="order-notes" class="form-label-custom">Flavour, Message, or Pickup Time (max 200 characters)</label>
+                                    <input type="text" id="order-notes" name="OrderNotes" class="form-input" required minlength="5" maxlength="200">
+                                </div>
+
+                                <p id="form-status" class="form-status"></p>
+
+                                <div class="cta-group">
+                                    <button type="button" id="check-form-btn" class="btn-secondary-cta">Check My Details</button>
+                                    <button type="submit" class="btn-primary-cta">Send Inquiry</button>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-12 col-md-4">
+                    <h3 class="footer-heading">Radhe Shyam Bakery</h3>
+                    <p class="footer-text">Fresh cakes, baked treats, beverages, and snacks at Shop No. 23, Irla, Navpada, Vile Parle West, Mumbai.</p>
+                </div>
+                <div class="col-12 col-md-4">
+                    <h3 class="footer-heading">Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="./index.html">Home</a></li>
+                        <li><a href="./about.html">About Us</a></li>
+                        <li><a href="./menu.html">Menu &amp; Prices</a></li>
+                        <li><a href="./contact.html">Contact &amp; Orders</a></li>
+                    </ul>
+                </div>
+                <div class="col-12 col-md-4">
+                    <h3 class="footer-heading">Connect With Us</h3>
+                    <p class="footer-text">Phone / WhatsApp: <a href="tel:+918432545070">8432545070</a></p>
+                    <p class="footer-text">Email: <a href="mailto:shreevardhandashmukhe47@gmail.com">shreevardhandashmukhe47@gmail.com</a></p>
+                    <p class="footer-text">Hours: Daily, 9:00 AM to 10:00 PM</p>
+                    <p class="footer-text">Google Maps: <a href="https://www.google.com/maps/search/?api=1&query=Radhe+Shyam+Bakery+Shop+No+23+Irla+Navpada+Vile+Parle+West+Mumbai" target="_blank">Find Us in Irla, Vile Parle West</a></p>
+                </div>
+            </div>
+            <p class="footer-bottom">Radhe Shyam Bakery, Shop No. 23, Irla, Navpada, Vile Parle West, Mumbai. Open-license food photos via Wikimedia Commons.</p>
+        </div>
+    </footer>
+
+    <script src="./script.js"></script>
+</body>
+</html>
