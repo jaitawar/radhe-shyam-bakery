@@ -1,5 +1,4 @@
 document.addEventListener("DOMContentLoaded", function () {
-    // 1. Mobile Navigation Menu Toggle (Module 7.2, 7.3, 7.4)
     const menuToggleBtn = document.getElementById("menu-toggle-btn");
     const mainNav = document.getElementById("main-nav");
 
@@ -9,7 +8,6 @@ document.addEventListener("DOMContentLoaded", function () {
         });
     }
 
-    // 2. Responsive Image Slider on Home Page (Module 6.5, 7.3, 7.5)
     const sliderImage = document.getElementById("slider-image");
     const sliderTitle = document.getElementById("slider-title");
     const sliderCaption = document.getElementById("slider-caption");
@@ -19,10 +17,10 @@ document.addEventListener("DOMContentLoaded", function () {
 
     const slides = [
         {
-            src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Typical_French_bakery_pastries.jpg/1280px-Typical_French_bakery_pastries.jpg",
-            alt: "Freshly baked pastries arranged in a warm bakery counter",
+            src: "https://upload.wikimedia.org/wikipedia/commons/f/f3/HK_CWB_Windsor_House_Paul_Lafayet_Bakery_shop_cake_food_counter_May-2012.JPG",
+            alt: "Freshly baked pastries arranged in a bakery counter",
             title: "Fresh Morning Pastry Counter",
-            caption: "Warm croissants, sweet buns, and daily bakes stocked fresh from 9:00 AM."
+            caption: "Warm pastries, cakes, and daily bakes stocked fresh from 9:00 AM."
         },
         {
             src: "https://upload.wikimedia.org/wikipedia/commons/d/df/Chocolate_cake.jpg",
@@ -69,14 +67,12 @@ document.addEventListener("DOMContentLoaded", function () {
             updateSlide(currentSlideIndex);
         });
 
-        // Auto-advance the gallery every 4 seconds
         setInterval(function () {
             currentSlideIndex = (currentSlideIndex + 1) % slides.length;
             updateSlide(currentSlideIndex);
         }, 4000);
     }
 
-    // 3. Contact Form Details Checker (Strictly Syllabus JS, no e.preventDefault)
     const checkFormBtn = document.getElementById("check-form-btn");
     const formStatus = document.getElementById("form-status");
 
