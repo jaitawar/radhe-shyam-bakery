@@ -13,7 +13,4 @@ FILES INCLUDED:
 - script.js     (Mobile menu toggle, responsive image slider, form checker)
 - README.txt    (This guide)
 
-IMAGE CREDITS:
-All food and bakery photos are open-license / Creative Commons images loaded directly
-from Wikimedia Commons, so no local image uploads are required.
 
