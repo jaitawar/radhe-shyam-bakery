@@ -17,9 +17,3 @@ IMAGE CREDITS:
 All food and bakery photos are open-license / Creative Commons images loaded directly
 from Wikimedia Commons, so no local image uploads are required.
 
-HOW TO DEPLOY ON GITHUB PAGES (2 MINUTES):
-1. Unzip this file on your computer.
-2. Create a new PUBLIC repository on GitHub (e.g., radhe-shyam-bakery).
-3. Upload all 7 files directly into the repository root and click Commit changes.
-4. Go to Settings -> Pages -> Branch: main / (root) -> Save.
-5. Wait 1-2 minutes, refresh, and copy your live public GitHub Pages URL.
